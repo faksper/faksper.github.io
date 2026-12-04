@@ -17,11 +17,3 @@ nav{
 hr{
 	height:9px;margin:49px 0 49px 0;border-width:0;background-color:#efedbf;
 }
-
-footer{
-	height:100px;background-color:#cdd5cb;color:#0aa0aa;border-top: 4px dotted #0aa0aa;
-}
-
-footer p{
-	background-color:#cdd5cb;color:#0aa0aa;
-}
